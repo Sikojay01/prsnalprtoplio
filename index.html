@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+    <title>Sikojay01 | Portopolio Website</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<nav class="navbar">
+
+        <a href="#home" class="brand">
+    <img src="LOGOFAJAR.webp" alt="FAJAR Logo">
+        </a>
+
+        <button class="menu-toggle" id="menu-toggle"
+            aria-label="Buka menu" aria-expanded="false">
+            ☰
+        </button>
+
+        <div class="menu" id="nav-menu">
+            <a href="index.html" class="active">Home</a>
+            <a href="about.html">About Me</a>
+            <a href="skill.html">My Skills</a>
+            <a href="project.html">My Project</a>
+            <a href="mylife.html">My life's journey</a>
+            <a href="galery.html">Galery</a>
+        </div>
+
+    </nav>
+
+    
+<main class="hero">
+
+    <!-- BAGIAN KIRI -->
+    <section class="hero-left">
+
+        <p class="hero-label">WELCOME TO MY WORLD</p>
+      
+<h1 class="typing-heading">
+
+    <span class="typing-line typing-first">
+        HELLO,
+    </span>
+
+    <span class="typing-line typing-second">
+        I'M <span>FAJAR</span>
+    </span>
+
+</h1>
+
+        <p class="hero-subtitle">
+            Personal Portfolio & Creative Journey
+        </p>
+
+    </section>
+
+
+    <!-- BAGIAN TENGAH -->
+    <section class="hero-center">
+
+        <img
+            src="./Potret%20Pria.png"
+            alt="Portrait of Fajar"
+        >
+
+    </section>
+
+
+    <!-- BAGIAN KANAN -->
+    <section class="hero-right">
+
+        <p class="hero-number">INTRODUCTION</p>
+
+        <h2>
+            WEB DEVELOPMENT<br>
+            & TECHNOLOGY
+        </h2>
+
+        <p>
+            Exploring technology, creating things,
+            and building my journey in the digital world.
+        </p>
+
+    </section>
+  <!-- SOCIAL MEDIA -->
+<section class="hero-social">
+
+    <a href="https://www.instagram.com/f4jar_sndta001?fqnt=NWhpam5yaHZ3a3dl" target="_blank">
+      <i class="fa-brands fa-instagram"></i>
+    </a>
+
+    <a href="https://wa.me/6287775261872" target="_blank">
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <a href="mailto:sundata24@gmail.com">
+      <i class="fa-solid fa-envelope"></i>
+    </a>
+
+</section>
+
+</main>
+
+    <!-- JAVASCRIPT MENU -->
+
+    <script>
+        const menuToggle = document.getElementById("menu-toggle");
+        const navMenu = document.getElementById("nav-menu");
+
+        menuToggle.addEventListener("click", function() {
+
+            navMenu.classList.toggle("active");
+
+            const isOpen = navMenu.classList.contains("active");
+
+            menuToggle.textContent = isOpen ? "✕" : "☰";
+            menuToggle.setAttribute("aria-expanded", isOpen);
+
+        });
+    </script>
+
+</body>
+</html>

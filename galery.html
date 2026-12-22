@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sikojay02 | Portopolio Website</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <h2 class="logo">FAJAR.4</h2>
+
+        <button class="menu-toggle" id="menu-toggle"
+            aria-label="Buka menu" aria-expanded="false">
+            ☰
+        </button>
+
+        <div class="menu" id="nav-menu">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Me</a>
+            <a href="skill.html">My Skills</a>
+            <a href="project.html">My Project</a>
+            <a href="mylife.html">My life's journey</a>
+            <a href="galery.html" class="active">Galery</a>
+        </div>
+
+    </nav>
+
+    <main class="container">
+
+        <h1>HELLO</h1>
+
+        <h2>COOMING SOON</h2>
+
+        <p>sedang dalam tahap pengembangan</p>
+
+    </main>
+
+    <!-- JAVASCRIPT MENU -->
+
+    <script>
+        const menuToggle = document.getElementById("menu-toggle");
+        const navMenu = document.getElementById("nav-menu");
+
+        menuToggle.addEventListener("click", function() {
+
+            navMenu.classList.toggle("active");
+
+            const isOpen = navMenu.classList.contains("active");
+
+            menuToggle.textContent = isOpen ? "✕" : "☰";
+            menuToggle.setAttribute("aria-expanded", isOpen);
+
+        });
+    </script>
+
+</body>
+</html>
