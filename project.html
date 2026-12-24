@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <title>Sikojay02 | Portopolio Website</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+      <a href="#home" class="brand">
+    <img src="LOGOFAJAR.webp" alt="FAJAR Logo">
+        </a>
+
+        <button class="menu-toggle" id="menu-toggle"
+            aria-label="Buka menu" aria-expanded="false">
+            ☰
+        </button>
+
+        <div class="menu" id="nav-menu">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Me</a>
+            <a href="skill.html">My Skills</a>
+            <a href="project.html" class="active">My Project</a>
+            <a href="mylife.html">My life's journey</a>
+            <a href="galery.html">Galery</a>
+        </div>
+
+    </nav>
+  
+<main class="projects-page">
+
+    <!-- PROJECTS HEADER -->
+    <section class="projects-header">
+
+        <h1>MY <span>PROJECT</span></h1>
+
+      <p class="projects-label">My creative work</p>
+
+        <p class="projects-description">
+            Several projects that have been part of my journey
+          in learning technology and the world of programming.
+          Each project has provided new experiences and lessons.
+        </p>
+
+    </section>
+
+
+    <!-- PROJECTS LIST -->
+    <section class="projects-grid">
+
+        <!-- PROJECT 01 -->
+        <article class="project-card">
+
+          <div class="project-image">
+    <img src="IMG_20261224_165053_957.jpg" alt="Computer Laboratory Network Planning">
+          </div>
+
+            <div class="project-content">
+
+                <p class="project-category">NETWORKING • SCHOOL PROJECT</p>
+
+                <h2>Computer Laboratory Network Planning</h2>
+
+                <p>
+                    Proyek tugas sekolah berupa perencanaan infrastruktur
+                    jaringan laboratorium komputer, mulai dari penyusunan
+                    kebutuhan perangkat, RAB, hingga simulasi konfigurasi
+                    jaringan menggunakan Cisco Packet Tracer.
+                </p>
+
+                <div class="project-tools">
+                    <span>Microsoft Excel</span>
+                    <span>Cisco Packet Tracer</span>
+                    <span>Networking</span>
+                </div>
+
+                <a href="projectlab.html" class="project-button">
+                    View Project
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- PROJECT 02 -->
+        <article class="project-card">
+
+            <div class="project-image">
+                <!-- Dokumentasi website akan ditambahkan nanti -->
+            </div>
+
+            <div class="project-content">
+
+                <p class="project-category">WEB DEVELOPMENT • PERSONAL PROJECT</p>
+
+                <h2>Sikojay01 — My First Website</h2>
+
+                <p>
+                    Proyek pribadi dalam membangun website portofolio
+                    pertama saya. Dimulai dari mempelajari HTML, CSS,
+                    dan JavaScript secara bertahap menggunakan
+                    smartphone Android.
+                </p>
+
+                <div class="project-tools">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+              <br>
+              <br>
+              <br>
+              <br>
+
+                <a href="project-website.html" class="project-button">
+                    View Project
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- PROJECT 03 - TEMPLATE UNTUK MASA DEPAN -->
+        <article class="project-card" hidden>
+            <!-- Proyek Python akan ditambahkan setelah selesai -->
+        </article>
+
+    </section>
+
+</main>
+
+    <!-- JAVASCRIPT MENU -->
+
+    <script>
+        const menuToggle = document.getElementById("menu-toggle");
+        const navMenu = document.getElementById("nav-menu");
+
+        menuToggle.addEventListener("click", function() {
+
+            navMenu.classList.toggle("active");
+
+            const isOpen = navMenu.classList.contains("active");
+
+            menuToggle.textContent = isOpen ? "✕" : "☰";
+            menuToggle.setAttribute("aria-expanded", isOpen);
+
+        });
+    </script>
+
+</body>
+</html>
